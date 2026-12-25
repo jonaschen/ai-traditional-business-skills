@@ -1,0 +1,9 @@
+# 案例館和案件資料只留在自己的電腦，不放進這裡
+library/
+wiki/
+raw/
+案件/
+*.private.*
+__pycache__/
+*.zip
+.DS_Store
