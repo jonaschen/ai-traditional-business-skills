@@ -50,3 +50,7 @@ python3 skills/case-librarian/scripts/library.py serve ~/my-library
 - 不要貼護照號碼、銀行帳號、密碼、完整合約、客人個資和配方。
 - 目前只在 Claude 上測過，還沒有在 Gemini 上完整測試。
 - 這裡只有方法。案例館的館藏和案件內容不會放上來。
+
+## 授權
+
+採用 [MIT 授權](LICENSE)：可以自由使用、修改、分享，也可以用在生意上，只要保留原本的授權聲明。內容照現況提供，不保證正確，使用結果由使用者自己負責。
