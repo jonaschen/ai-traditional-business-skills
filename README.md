@@ -51,6 +51,12 @@ python3 skills/case-librarian/scripts/library.py serve ~/my-library
 - 目前只在 Claude 上測過，還沒有在 Gemini 上完整測試。
 - 這裡只有方法。案例館的館藏和案件內容不會放上來。
 
+## 聯絡
+
+用了有問題、覺得哪裡不對，或想聊聊你的情況，都歡迎[在這裡留言](https://github.com/jonaschen/ai-traditional-business-skills/issues/new?template=message.md)。需要先登入 GitHub 帳號（免費）。
+
+**留言是公開的。** 請不要寫客人個資、合約、配方或帳號。
+
 ## 授權
 
 採用 [MIT 授權](LICENSE)：可以自由使用、修改、分享，也可以用在生意上，只要保留原本的授權聲明。內容照現況提供，不保證正確，使用結果由使用者自己負責。
